@@ -1,0 +1,44 @@
+[
+  {
+    "license": "ABC123",
+    "brand": "volvo",
+    "year": "2010",
+    "miles": "17 516",
+    "price": "95 000"
+  },
+  {
+    "license": "GMI35S",
+    "brand": "kia",
+    "year": "2018",
+    "miles": "16 349",
+    "price": "114 000"
+  },
+  {
+    "license": "JUL024",
+    "brand": "saab",
+    "year": "2010",
+    "miles": "13 128",
+    "price": "89 000"
+  },
+  {
+    "license": "SKF342",
+    "brand": "skoda",
+    "year": "2015",
+    "miles": "10 414",
+    "price": "92 000"
+  },
+  {
+    "license": "DAL434",
+    "brand": "opel",
+    "year": "2018",
+    "miles": "6810",
+    "price": "98 000"
+  },
+  {
+    "license": "ABC123",
+    "brand": "volvo",
+    "year": "2015",
+    "miles": "17 516",
+    "price": "95 000"
+  }
+]
